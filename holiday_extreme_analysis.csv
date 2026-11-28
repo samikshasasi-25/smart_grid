@@ -1,0 +1,9 @@
+,MAE_MW,Hours
+All hours,1203.0,29045
+Weekdays,1199.0,20741
+Weekends,1211.0,8304
+US federal holidays,1644.0,768
+Non-holidays,1191.0,28277
+Top 5% load hours,2119.0,1453
+Summer (Jun-Aug),1383.0,8137
+Winter (Dec-Feb),1294.0,6504
