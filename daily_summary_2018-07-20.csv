@@ -1,0 +1,8 @@
+Date,Peak_MW,Peak_Hour,Mean_MW,Status,Recommendation
+2018-07-21,39479,18,32806,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-22,40283,17,32950,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-23,48250,18,38868,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-24,47505,15,39169,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-25,46866,18,38849,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-26,47243,14,38604,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
+2018-07-27,46003,17,38026,HIGH-DEMAND DAY,Plan demand response; shift heavy loads away from the peak hour
