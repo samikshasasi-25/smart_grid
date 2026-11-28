@@ -1,0 +1,5 @@
+Variant,MAE_MW,RMSE_MW,R2,MAPE_%,Holiday_MAE_MW,Top5pct_load_MAE_MW,MAE_change_%,Holiday_MAE_change_%
+A. Baseline (calendar + past load),4060.485,5608.756,0.888,4.014,5635.866,7835.859,0.0,0.0
+B. + holidays,4063.284,5626.756,0.887,4.015,5314.372,7925.226,0.1,-5.7
+C. + weather,3324.188,4062.464,0.941,3.391,3796.881,4886.159,-18.1,-32.6
+D. + holidays + weather,3255.426,3985.587,0.943,3.316,3877.485,4837.279,-19.8,-31.2
