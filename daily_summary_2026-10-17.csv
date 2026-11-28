@@ -1,0 +1,8 @@
+Date,Peak_MW,Peak_Hour,Mean_MW,Status,Recommendation
+2026-10-18,85934,20,78456,NORMAL,No action
+2026-10-19,100742,20,89555,WARNING DAY,Pre-cool/pre-heat; defer non-critical loads
+2026-10-20,100375,20,91373,WARNING DAY,Pre-cool/pre-heat; defer non-critical loads
+2026-10-21,101015,20,92031,WARNING DAY,Pre-cool/pre-heat; defer non-critical loads
+2026-10-22,95196,20,88460,NORMAL,No action
+2026-10-23,91487,20,86546,NORMAL,No action
+2026-10-24,84916,20,80133,NORMAL,No action
